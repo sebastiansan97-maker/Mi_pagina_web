@@ -1,0 +1,76 @@
+body 
+{
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #20c2f3;
+  color: #333;
+}
+
+header,footer
+{
+  margin-bottom: 20px;
+  padding: 10;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+  box-shadow: 0px 2px 5px rgba(245, 1, 1, 0.1);
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+h2 {
+  color: whitesmoke;
+  text-align: center;
+}
+
+/* Barra de navegación */
+nav {
+  display: flex;                /* coloca logo y enlaces en fila */
+  justify-content: space-between; /* separa logo de menú */
+  align-items: center;          /* centra verticalmente */
+  padding: 10px 100px;
+  background-color: #a9cef3;    /* azul oscuro */
+  color: white;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Lista de enlaces */
+.nav-links {
+  list-style: none;   /* quita viñetas */
+  display: flex;      /* coloca los li en fila */
+  gap: 40px;          /* separación entre enlaces */
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces */
+.nav-links a {
+  text-decoration: none;   /* sin subrayado */
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;  /* animación al pasar el mouse */
+}
+
+.nav-links a:hover {
+  color: #16a085;          /* cambia a verde al pasar el mouse */
+}
+.about-container {
+  display: flex;
+  align-items: center; /* centra verticalmente */
+  gap: 20px;           /* espacio entre imagen y texto */
+}
+
+.about-container img {
+  width: 300px;        /* ajusta el tamaño si lo deseas */
+  border-radius: 8px;
+}
+
+.about-info {
+  flex: 2;             /* el texto ocupa el espacio restante */
+}
